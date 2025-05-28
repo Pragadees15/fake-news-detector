@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Detector | Advanced AI Analysis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="description" content="AI-powered fake news detection tool with state-of-the-art accuracy">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-shield-alt"></i>
+                <h1>Fake News Detector</h1>
+            </div>
+            <p class="subtitle">A tool that analyzes news articles to detect potential misinformation using advanced natural language processing and machine learning techniques.</p>
+        </header>
+
+        <main>
+            <div class="app-wrapper">
+                <div class="input-section">
+                    <div class="input-header">
+                        <h2><i class="fas fa-file-alt"></i> Analyze Article</h2>
+                        <div class="input-hint">Paste any news article to verify its authenticity</div>
+                    </div>
+                    <div class="button-group" style="margin-bottom: 15px;">
+                        <button id="generate-btn" class="secondary-btn"><i class="fas fa-random"></i> Generate Random News</button>
+                    </div>
+                    <div id="source-info" class="source-info" style="display: none;">
+                        <span class="source-badge">Source: <span id="source-type"></span></span>
+                        <span class="subject-badge">Category: <span id="subject-type"></span></span>
+                    </div>
+                    <textarea id="news-text" placeholder="Paste your news article here..."></textarea>
+                    <div class="button-group">
+                        <button id="clear-btn" class="secondary-btn"><i class="fas fa-eraser"></i> Clear</button>
+                        <button id="analyze-btn" class="primary-btn"><i class="fas fa-search"></i> Analyze Article</button>
+                    </div>
+                </div>
+
+                <div class="result-section" id="result-section" style="display: none;">
+                    <div class="result-card">
+                        <div class="result-header">
+                            <h2><i class="fas fa-chart-pie"></i> Analysis Result</h2>
+                            <div class="confidence-container">
+                                <span>Confidence Level</span>
+                                <div class="confidence-meter">
+                                    <div class="meter-fill" id="confidence-meter"></div>
+                                </div>
+                                <span id="confidence-percentage">0%</span>
+                            </div>
+                        </div>
+                        <div class="result-content">
+                            <div class="verdict">
+                                <div class="verdict-icon" id="verdict-icon">
+                                    <i class="fas fa-question-circle"></i>
+                                </div>
+                                <div class="verdict-text">
+                                    <div class="prediction" id="prediction-text">Waiting for analysis...</div>
+                                    <div class="confidence" id="confidence-text"></div>
+                                </div>
+                            </div>
+                            <div class="info-box">
+                                <p><i class="fas fa-info-circle"></i> This analysis is based on our model trained on the latest verified and fake news articles. While highly accurate, always cross-verify important information.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="loading" id="loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Analyzing article...</p>
+                    <span class="loading-info">This may take a few seconds</span>
+                </div>
+            </div>
+
+            <div class="how-it-works">
+                <h2>How It Works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-icon"><i class="fas fa-paste"></i></div>
+                        <div class="step-content">
+                            <h3>Paste Article</h3>
+                            <p>Copy and paste any news article text you want to verify</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon"><i class="fas fa-robot"></i></div>
+                        <div class="step-content">
+                            <h3>AI Analysis</h3>
+                            <p>Our advanced algorithm analyzes text patterns and contextual clues</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-icon"><i class="fas fa-check-circle"></i></div>
+                        <div class="step-content">
+                            <h3>Get Results</h3>
+                            <p>Receive instant assessment with detailed confidence metrics</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>© Fake News Detector | Powered by Advanced Machine Learning</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html> 
