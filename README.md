@@ -230,7 +230,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### 🌟 **Star this repo if you found it helpful!** 🌟
 
-**Made with 💻 and ☕ by Pragadees15**
+**Made with 💻 and ☕ by [@PRAGADEESWARAN K](https://github.com/Pragadees15), [@PRASHETH P](https://github.com/hashprasheeth), [@LOGAPRIYAN R](https://github.com/logapriyanr), [@AHAMED ZAIN](https://github.com/Ahamedzain)**
 
 [![GitHub stars](https://img.shields.io/github/stars/Pragadees15/fake-news-detector?style=social)](https://github.com/Pragadees15/fake-news-detector/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Pragadees15/fake-news-detector?style=social)](https://github.com/Pragadees15/fake-news-detector/network/members)
